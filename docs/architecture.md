@@ -301,11 +301,8 @@ qualcomm-vmware-to-azure-migration/
     └── ADR-001-migration-strategy.md
 ```
 
-## 11. Interview explanation
 
-“I worked on an enterprise infrastructure migration involving VMware virtual machines moving to Azure IaaS. The work required more than creating Azure VMs: we needed to understand the source estate, application dependencies, target sizing, network and identity requirements, and operational controls. The migration lifecycle included discovery and assessment, landing-zone readiness, wave planning, replication, isolated test migration, production cutover, validation, and post-migration stabilization. Key integration areas were DNS, routing, firewall rules, identity, monitoring, backup, patching, and CMDB updates. I would explain my exact contribution by separating the tasks I personally executed from the activities owned by the cloud, network, application, and security teams.”
-
-## 12. References
+## 11. References
 
 - Microsoft Learn — Azure Migrate: https://learn.microsoft.com/azure/migrate/
 - Microsoft Learn — VMware migration with Azure Migrate: https://learn.microsoft.com/azure/migrate/tutorial-migrate-vmware
